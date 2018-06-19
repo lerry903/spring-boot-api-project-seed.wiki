@@ -1,10 +1,10 @@
-项目简单的使用说明：
+**项目简单的使用说明：**
 
 1、修改test包下面CodeGenerator类的数据库配置信息和一些其他特殊要求的配置
 
 2、运行CodeGenerator类用以自动生成单表增删改查的RESTful API
 
-一些简单的使用示例：
+**一些简单的使用示例：**
 
 1、findByCondition,查询条件的例子
 
@@ -16,13 +16,13 @@
         userService.findByCondition(condition);
         // select * from user where username = 'lerry' and sex = 1 order by id desc;
 
-其他配置：
+**其他配置：**
 
 1、Druid多数据源配置：
 （[查看官方中文文档](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)）
 
 
-其他工具访问地址：
+**其他工具访问地址：**
 
 Swagger 访问地址：http://localhost:8080/swagger-ui.html
 
