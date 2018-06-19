@@ -7,14 +7,16 @@
 一些简单的使用示例：
 
 1、findByCondition,查询条件的例子
-Condition condition = new Condition(User.class);
 
+        Condition condition = new Condition(User.class);
         condition.createCriteria()
             .andEqualTo("username","lerry")
             .andEqualTo("sex",1);
-
         condition.orderBy("id").desc();
-
         userService.findByCondition(condition);
-
         // select * from user where username = 'lerry' and sex = 1 order by id desc;
+
+其他配置：
+
+1、Druid多数据源配置：
+（[查看官方中文文档](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)）
