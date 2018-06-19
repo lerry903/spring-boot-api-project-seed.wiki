@@ -20,3 +20,8 @@
 
 1、Druid多数据源配置：
 （[查看官方中文文档](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)）
+
+
+Swagger 访问地址：http://localhost:8080/swagger-ui.html
+
+Druid 访问地址：http://localhost:8080/druid/index.html
