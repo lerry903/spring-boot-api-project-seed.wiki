@@ -1,3 +1,5 @@
 项目简单的使用说明：
+
 1、修改test包下面CodeGenerator类的数据库配置信息和一些其他特殊要求的配置
+
 2、运行CodeGenerator类用以自动生成单表增删改查的RESTful API
