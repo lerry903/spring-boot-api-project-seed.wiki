@@ -3,3 +3,18 @@
 1、修改test包下面CodeGenerator类的数据库配置信息和一些其他特殊要求的配置
 
 2、运行CodeGenerator类用以自动生成单表增删改查的RESTful API
+
+一些简单的使用示例：
+
+1、findByCondition,查询条件的例子
+Condition condition = new Condition(User.class);
+
+        condition.createCriteria()
+            .andEqualTo("username","lerry")
+            .andEqualTo("sex",1);
+
+        condition.orderBy("id").desc();
+
+        userService.findByCondition(condition);
+
+        // select * from user where username = 'lerry' and sex = 1 order by id desc;
