@@ -4,6 +4,12 @@
 
 2、运行CodeGenerator类用以自动生成单表增删改查的RESTful API
 
+3、修改配置文件中的数据库连接信息和数据源监控登录用户名密码。
+   注意：
+       数据库密码和监控密码加密
+
+       java -cp maven包地址\org\jasypt\jasypt\1.9.2\jasypt-1.9.2.jar org.jasypt.intf.cli.JasyptPBEStringEncryptionCLI input="你的数据库密码" password=salt值 algorithm=PBEWithMD5AndDES
+
 **一些简单的使用示例：**
 
 1、findByCondition,查询条件的例子
